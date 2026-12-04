@@ -15,7 +15,7 @@ button:focus-visible{outline:3px solid #c85a80;outline-offset:4px}
 h1,h2,h3,p{margin-top:0}
 h1,h2,h3{line-height:1.16;letter-spacing:-.025em}
 h1{font-family:Georgia,Times New Roman,serif;font-size:clamp(2.6rem,5vw,5rem);font-weight:400}
-h2{font-family:Georgia,Times New Roman,serif;font-size:clamp(2rem,3vw,3.1rem);font-weight:400}
+h2{font-family:Georgia,Times New Roman,serif;font-size:clamp(1.75rem,2.4vw,2.4rem);font-weight:400}
 h3{font-size:1.25rem;font-weight:650}
 p{margin-bottom:1.1rem}
 .eyebrow{font-size:.83rem;letter-spacing:.19em;text-transform:uppercase;font-weight:700;line-height:1.5;margin-bottom:1.1rem}
@@ -66,14 +66,14 @@ p{margin-bottom:1.1rem}
 .feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
 .feature{background:#fff;padding:2rem;box-shadow:0 1px 2px #25212a12;display:flex;flex-direction:column;min-height:300px}
 .feature-rule{height:3px;width:65px;background:var(--wine);margin-bottom:1.7rem}
-.feature h3{font-family:Georgia,Times New Roman,serif;font-weight:400;font-size:1.55rem}
+.feature h3{font-family:Georgia,Times New Roman,serif;font-weight:400;font-size:1.35rem}
 .feature p{color:var(--muted)}
 .feature a{margin-top:auto;font-weight:700}
 .closing-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:center}
 .closing-grid>div:first-child p{max-width:520px}
 .highlight-card{background:var(--plum);color:#fff;padding:2.4rem;border-left:5px solid #ae3b60}
 .highlight-card .eyebrow{color:#d5b8c5}
-.highlight-card h3{font-family:Georgia,Times New Roman,serif;font-size:1.8rem;font-weight:400}
+.highlight-card h3{font-family:Georgia,Times New Roman,serif;font-size:1.55rem;font-weight:400}
 .highlight-card p{color:#eee2e8}
 .highlight-card a{color:#fff;font-weight:700}
 .highlight-card.light{background:#fff;color:var(--ink);border-left-color:var(--wine)}
@@ -115,7 +115,7 @@ p{margin-bottom:1.1rem}
 .education-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(3rem,7vw,7rem);align-items:start}
 .education-aside{background:var(--plum);color:#fff;padding:2.3rem;margin-top:2rem}
 .education-aside .eyebrow{color:#d8bfca}
-.education-aside h3{font-family:Georgia,Times New Roman,serif;font-size:1.8rem;font-weight:400}
+.education-aside h3{font-family:Georgia,Times New Roman,serif;font-size:1.55rem;font-weight:400}
 .education-aside p:last-child{color:#e7dbe1;margin-bottom:0}
 .contact-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(3rem,7vw,7rem)}
 .contact-email{display:inline-block;font-family:Georgia,Times New Roman,serif;font-size:clamp(1.6rem,3vw,2.4rem);margin:1rem 0 1.5rem;overflow-wrap:anywhere}
@@ -280,17 +280,24 @@ body{font-size:1.0625rem}
 .challenge-note .eyebrow{margin-bottom:.5rem}
 .challenge-note p:not(.eyebrow){margin-bottom:.75rem}
 .challenge-note a{font-weight:700}
-.intro-balance{max-width:1100px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2.5rem,6vw,6rem);align-items:center}
-.intro-balance .intro-copy{min-width:0}
-.intro-balance .intro-copy .large-copy{margin-bottom:0}
-.intro-detail{border-left:1px solid var(--silver);padding-left:clamp(2rem,4vw,4rem)}
-.intro-detail p{max-width:540px}
+.intro-balance{max-width:1100px}
+.intro-balance .intro-copy{max-width:900px;margin-inline:auto}
+.intro-balance .intro-copy h2{max-width:900px}
+.intro-balance .intro-copy .large-copy{max-width:850px}
 .education-grid .education-aside{margin-top:0}
-@media(max-width:760px){
-  .intro-balance{grid-template-columns:1fr;gap:1.5rem}
-  .intro-detail{border-left:0;border-top:1px solid var(--silver);padding:1.5rem 0 0}
-}
 @media(max-width:760px){
   .site-nav{flex-wrap:wrap;overflow:visible;width:100%;margin-left:0;justify-content:center;padding-bottom:0}
   .site-nav a{white-space:nowrap;padding:.4rem .5rem}
 }
+
+/* Review update: quiet footer signature and grouped credentials. */
+.footer-motto{display:block;color:var(--silver);font-family:Georgia,Times New Roman,serif;font-size:.82rem;font-style:italic;margin-bottom:.25rem}
+.level-group{margin-top:1.2rem}
+.level-group h4{font-size:.88rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 .45rem}
+.qualification-group .level-group:first-of-type{margin-top:.5rem}
+.footer-note{text-align:center}
+.insights-list{display:grid;gap:1.3rem;max-width:880px}
+.insight-essay{border-top:3px solid var(--burgundy);padding:1.8rem 0 1rem}
+.insight-essay h2{font-size:clamp(1.65rem,2.5vw,2.3rem)}
+.insight-essay p{max-width:780px}
+.insight-essay a{font-weight:700}
