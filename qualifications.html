@@ -13,7 +13,312 @@
   <meta property="og:image" content="https://www.pbest.co.uk/assets/peter-best-original.png">
   <meta name="twitter:card" content="summary">
   <link rel="canonical" href="https://www.pbest.co.uk/qualifications.html">
-  <link rel="stylesheet" href="assets/styles.css">
+  <style>
+:root{--burgundy:#591730;--wine:#7f2548;--plum:#321e2a;--charcoal:#242328;--ink:#302e33;--muted:#626169;--silver:#dad7dc;--pale:#f5f3f5;--white:#fff;--shell:1180px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--white);color:var(--ink);font-family:Segoe UI,Arial,sans-serif;font-size:1rem;line-height:1.7}
+img,svg{display:block;max-width:100%}
+a{color:var(--burgundy);text-decoration-thickness:1px;text-underline-offset:.22em}
+a:hover{color:#ad315e}
+a:focus-visible{outline:3px solid #c85a80;outline-offset:4px;border-radius:2px}
+button:focus-visible{outline:3px solid #c85a80;outline-offset:4px}
+.shell{width:min(var(--shell),calc(100% - 3.5rem));margin-inline:auto}
+.skip-link{position:absolute;top:-5rem;left:1rem;background:#fff;color:var(--burgundy);padding:.6rem 1rem;z-index:1000}
+.skip-link:focus{top:.5rem}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.nowrap{white-space:nowrap}
+h1,h2,h3,p{margin-top:0}
+h1,h2,h3{line-height:1.16;letter-spacing:-.025em}
+h1{font-family:Georgia,Times New Roman,serif;font-size:clamp(2.6rem,5vw,5rem);font-weight:400}
+h2{font-family:Georgia,Times New Roman,serif;font-size:clamp(1.75rem,2.4vw,2.4rem);font-weight:400}
+h3{font-size:1.25rem;font-weight:650}
+p{margin-bottom:1.1rem}
+.eyebrow{font-size:.83rem;letter-spacing:.19em;text-transform:uppercase;font-weight:700;line-height:1.5;margin-bottom:1.1rem}
+.eyebrow.burgundy{color:var(--wine)}
+.large-copy,.lead{font-size:clamp(1.12rem,1.7vw,1.32rem);line-height:1.55}
+.small-note{font-size:.91rem;color:var(--muted)}
+.section-pad{padding-block:clamp(3.5rem,6vw,6rem)}
+.site-header{background:#fff;border-bottom:1px solid #e6e3e7;position:relative;z-index:3}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:88px}
+.identity{display:flex;flex-direction:column;gap:.05rem;min-width:180px;text-decoration:none;line-height:1.2}
+.identity-name{font-family:Georgia,Times New Roman,serif;color:var(--burgundy);font-size:1.65rem;letter-spacing:-.03em}
+.site-nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:.25rem .3rem}
+.site-nav a{color:#47434b;text-decoration:none;font-size:.88rem;font-weight:650;padding:.55rem .64rem;border-radius:2px}
+.site-nav a:hover,.site-nav a[aria-current="page"]{color:var(--burgundy);background:#f4eaf0}
+.home-hero{min-height:600px;background:radial-gradient(circle at 57% 35%,#69243e 0%,#451a2d 42%,#211f25 100%);position:relative;color:#fff;overflow:hidden}
+.hero-graphic{position:absolute;inset:0;opacity:.62;pointer-events:none}
+.hero-graphic svg{width:100%;height:100%}
+.hero-contours{position:absolute;top:-8%;left:-4%;width:68%;height:88%;opacity:.5;pointer-events:none}
+.hero-contours svg{height:100%;width:100%}
+.hero-inner{min-height:600px;position:relative;display:flex;align-items:center}
+.hero-copy{position:relative;z-index:1;max-width:690px;padding:5.3rem 0 6.5rem}
+.hero-copy .eyebrow{color:#e6ccd6;text-shadow:0 1px 4px #211f25}
+.hero-copy h1{font-size:clamp(4rem,9vw,8.2rem);margin-bottom:.2rem;text-shadow:0 2px 16px #24141d}
+.hero-letters{font-size:clamp(1.15rem,2vw,1.55rem);color:#e9e4e7;letter-spacing:.06em;margin-bottom:1.5rem}
+.hero-rule{height:3px;width:180px;background:linear-gradient(90deg,#ad345d 0 45%,#c6bfc5 45% 100%);margin:1.5rem 0}
+.hero-tagline{font-family:Georgia,Times New Roman,serif;font-style:italic;font-size:clamp(1.5rem,2.8vw,2.45rem);line-height:1.4;text-shadow:0 1px 10px #24141d}
+.hero-link{display:inline-block;color:#fff;text-decoration:none;border-bottom:2px solid #d15b81;padding-bottom:.25rem;font-weight:700;margin-top:.5rem}
+.hero-link:hover{color:#f6c7d7}
+.hero-data{position:absolute;right:0;top:19%;width:35%;height:240px;opacity:.45;pointer-events:none}
+.hero-data svg{position:absolute;inset:0;width:100%;height:100%}
+.data-bars{position:absolute;inset:10% 0 0;display:flex;align-items:flex-end;justify-content:space-around;gap:6%}
+.data-bars i{display:block;width:9%;height:var(--h);background:linear-gradient(0deg,transparent,#b498a6)}
+.data-bars i:nth-child(1){--h:30%}.data-bars i:nth-child(2){--h:42%}.data-bars i:nth-child(3){--h:38%}.data-bars i:nth-child(4){--h:63%}.data-bars i:nth-child(5){--h:52%}.data-bars i:nth-child(6){--h:72%}.data-bars i:nth-child(7){--h:66%}.data-bars i:nth-child(8){--h:90%}
+.intro-grid{display:grid;grid-template-columns:minmax(250px,.78fr) 1.22fr;gap:clamp(3rem,7vw,7rem);align-items:center}
+.portrait-wrap{position:relative;padding:0 1.2rem 1.2rem 0}
+.portrait-wrap::after{content:"";position:absolute;inset:1.2rem 0 0 1.2rem;border:1px solid #a7939d;z-index:-1}
+.portrait{width:100%;aspect-ratio:1;object-fit:cover;object-position:center;border-radius:2px}
+.intro-copy h2{max-width:650px}
+.intro-copy h2 span{display:block;font-family:Segoe UI,Arial,sans-serif;font-size:clamp(1.07rem,1.7vw,1.5rem);font-weight:600;letter-spacing:.01em;color:var(--burgundy);margin-top:.5rem}
+.intro-copy p:not(.eyebrow){max-width:650px}
+.action-row{display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap;margin-top:2rem}
+.button{display:inline-block;background:var(--burgundy);color:#fff;text-decoration:none;font-weight:700;padding:.75rem 1.4rem;border-radius:2px}
+.button:hover{background:#762143;color:#fff}
+.quiet-link{font-weight:700}
+.soft-section{background:var(--pale)}
+.section-heading{max-width:700px;margin-bottom:2rem}
+.section-heading h2{margin-bottom:0}
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.feature{background:#fff;padding:2rem;box-shadow:0 1px 2px #25212a12;display:flex;flex-direction:column;min-height:300px}
+.feature-rule{height:3px;width:65px;background:var(--wine);margin-bottom:1.7rem}
+.feature h3{font-family:Georgia,Times New Roman,serif;font-weight:400;font-size:1.35rem}
+.feature p{color:var(--muted)}
+.feature a{margin-top:auto;font-weight:700}
+.closing-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.closing-grid>div:first-child p{max-width:520px}
+.highlight-card{background:var(--plum);color:#fff;padding:2.4rem;border-left:5px solid #ae3b60}
+.highlight-card .eyebrow{color:#d5b8c5}
+.highlight-card h3{font-family:Georgia,Times New Roman,serif;font-size:1.55rem;font-weight:400}
+.highlight-card p{color:#eee2e8}
+.highlight-card a{color:#fff;font-weight:700}
+.highlight-card.light{background:#fff;color:var(--ink);border-left-color:var(--wine)}
+.highlight-card.light p{color:var(--muted)}
+.highlight-card.light a{color:var(--burgundy)}
+.page-masthead{background:radial-gradient(circle at 70% 0,#6c2a45 0,#3b1e2e 50%,#222127 100%);color:#fff;position:relative;overflow:hidden}
+.page-masthead::before{content:"";position:absolute;right:-10%;bottom:-50%;height:130%;width:65%;border:1px solid #ffffff1f;border-radius:47% 53% 46% 54%;transform:rotate(-25deg);box-shadow:0 0 0 25px #ffffff09,0 0 0 50px #ffffff08,0 0 0 75px #ffffff07,0 0 0 100px #ffffff05}
+.masthead-inner{position:relative;max-width:var(--shell);padding-block:clamp(4rem,7vw,7rem)}
+.masthead-inner h1{max-width:860px;margin-bottom:1rem}
+.masthead-inner .lead{max-width:760px;color:#e9dfe5;margin-bottom:0}
+.masthead-inner .eyebrow{color:#d9b5c2}
+.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(3rem,7vw,7rem);align-items:start}
+.prose{max-width:760px}
+.prose h2:not(:first-child){margin-top:2.5rem}
+.prose .button{margin-top:1rem}
+.profile-figure{margin:0;background:var(--pale);padding:1rem}
+.profile-figure img{aspect-ratio:1;object-fit:cover;width:100%}
+.qualifications-layout{display:grid;grid-template-columns:minmax(220px,.7fr) 1.3fr;gap:clamp(2rem,6vw,6rem)}
+.section-intro p{color:var(--muted);max-width:300px}
+.credential-list{border-top:1px solid #ccc7ce}
+.credential{border-bottom:1px solid #ccc7ce;padding:1.2rem 0}
+.credential h3{font-size:1.27rem;margin-bottom:.2rem}
+.credential p{color:var(--muted);margin:0}
+.badge{font-family:Segoe UI,Arial,sans-serif;vertical-align:middle;display:inline-block;background:#f0e4e9;color:var(--burgundy);font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;padding:.2rem .45rem;margin-left:.4rem}
+.credential-grid{display:grid;grid-template-columns:repeat(2,1fr);column-gap:2rem}
+.border-section{border-top:1px solid #e7e3e8}
+.research-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(3rem,7vw,7rem);align-items:start}
+.insight-panel{background:var(--pale);border-top:4px solid var(--wine);padding:2.3rem}
+.insight-panel .eyebrow{color:var(--burgundy)}
+.insight-panel ul{padding-left:1.2rem;margin:0}
+.insight-panel li{padding:.5rem 0;border-bottom:1px solid #ddd7dd}
+.insight-panel li:last-child{border:0}
+.publication-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.25rem}
+.publication{border:1px solid #e2dfe3;border-top:4px solid var(--burgundy);padding:2rem;display:flex;flex-direction:column;min-height:280px}
+.publication-meta{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:var(--muted);font-size:.78rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;margin-bottom:1.3rem}
+.publication h2{font-family:Georgia,Times New Roman,serif;font-size:1.65rem;margin-bottom:.8rem}
+.publication p{color:var(--muted)}
+.publication a{margin-top:auto;font-weight:700}
+.education-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(3rem,7vw,7rem);align-items:start}
+.education-aside{background:var(--plum);color:#fff;padding:2.3rem;margin-top:2rem}
+.education-aside .eyebrow{color:#d8bfca}
+.education-aside h3{font-family:Georgia,Times New Roman,serif;font-size:1.55rem;font-weight:400}
+.education-aside p:last-child{color:#e7dbe1;margin-bottom:0}
+.contact-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(3rem,7vw,7rem)}
+.contact-email{display:inline-block;font-family:Georgia,Times New Roman,serif;font-size:clamp(1.6rem,3vw,2.4rem);margin:1rem 0 1.5rem;overflow-wrap:anywhere}
+.contact-links{background:var(--pale);padding:2rem}
+.contact-links h2{font-size:1.8rem}
+.contact-links a{display:flex;flex-direction:column;padding:1.2rem 0;border-top:1px solid #d7d1d8;text-decoration:none}
+.contact-links a span{font-size:.8rem;text-transform:uppercase;letter-spacing:.13em;color:var(--muted);font-weight:700}
+.contact-links a strong{font-size:1.15rem;color:var(--burgundy)}
+.site-footer{background:var(--charcoal);color:#fff;padding:3rem 0 1.5rem}
+.footer-inner{display:flex;justify-content:space-between;gap:2rem;align-items:start}
+.footer-inner>div:first-child{display:flex;flex-direction:column;gap:.2rem}
+.footer-inner strong{font-family:Georgia,Times New Roman,serif;font-size:1.5rem;font-weight:400}
+.footer-inner span{color:#d1cbd0;font-size:.9rem}
+.footer-links{display:flex;gap:1.3rem;flex-wrap:wrap}
+.footer-links a{color:#fff;text-decoration:none;font-weight:700;font-size:.9rem}
+.footer-links a:hover{text-decoration:underline}
+.footer-note{font-size:.77rem;color:#bbb4bb;margin-top:2.5rem;margin-bottom:0;border-top:1px solid #ffffff28;padding-top:1rem}
+@media(max-width:1050px){.header-inner{align-items:flex-start;flex-direction:column;padding-block:1rem}.site-nav{justify-content:flex-start;margin-left:-.6rem}.hero-data{right:-5%;top:25%}.home-hero,.hero-inner{min-height:560px}}
+@media(max-width:760px){.shell{width:min(var(--shell),calc(100% - 2.4rem))}.site-nav{flex-wrap:nowrap;overflow-x:auto;width:calc(100% + 1.2rem);padding-bottom:.2rem;scrollbar-width:thin}.site-nav a{white-space:nowrap}.home-hero,.hero-inner{min-height:530px}.hero-copy{padding:4rem 0 5rem}.hero-data{display:none}.hero-contours{width:110%;opacity:.35}.intro-grid,.about-grid,.qualifications-layout,.research-grid,.education-grid,.contact-grid,.closing-grid{grid-template-columns:1fr}.intro-grid{gap:2.5rem}.portrait-wrap{max-width:450px}.profile-figure{max-width:450px}.feature-grid{grid-template-columns:1fr}.feature{min-height:230px}.publication-list{grid-template-columns:1fr}.publication{min-height:220px}.qualifications-layout{gap:1rem}.section-intro p{max-width:650px}.education-aside{margin-top:0}.footer-inner{flex-direction:column}}
+@media(max-width:470px){.shell{width:calc(100% - 2rem)}.identity-name{font-size:1.45rem}.hero-copy h1{font-size:4.1rem}.hero-tagline{font-size:1.55rem}.home-hero,.hero-inner{min-height:500px}.hero-graphic svg{width:180%;max-width:none;transform:translateX(-18%)}.publication{padding:1.5rem}.credential-grid{grid-template-columns:1fr}.badge{display:table;margin:.5rem 0 0}.contact-links{padding:1.5rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Website banner: a composed layout using only the landscape portion of the original artwork. */
+.home-hero,.page-masthead{width:min(1160px,calc(100% - 3.5rem));margin:1.5rem auto 0;border-radius:3px;overflow:hidden}
+.home-hero,.hero-inner{min-height:430px}
+.hero-graphic,.hero-contours{display:none}
+.hero-landscape{position:absolute;z-index:0;inset:0 auto 0 0;width:43%;background-image:url("https://www.pbest.co.uk/assets/peak-district-banner-original.png");background-size:auto 170%;background-position:left bottom;background-repeat:no-repeat}
+.hero-landscape::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 45%,#401b2de8 100%)}
+.hero-inner{width:calc(100% - 4rem);display:grid;grid-template-columns:42% 58%;align-items:center}
+.hero-copy{grid-column:2;width:100%;max-width:none;padding:2.2rem 0 2.2rem 1.5rem}
+.hero-copy h1{font-size:clamp(3.4rem,5vw,5.5rem)}
+.hero-letters{font-size:1.13rem;margin-bottom:.7rem}
+.hero-rule{margin:.8rem 0}
+.hero-tagline{font-size:clamp(1.28rem,2vw,1.8rem);line-height:1.27;margin-bottom:.8rem}
+.hero-data{opacity:.16;right:1%;top:8%;width:25%;height:180px}
+.masthead-inner{width:calc(100% - 5rem);padding-block:3.4rem}
+.masthead-inner h1{font-size:clamp(2.6rem,4vw,4rem)}
+.intro-grid,.about-grid{max-width:1000px;gap:clamp(2rem,6vw,5rem)}
+.intro-grid{grid-template-columns:240px minmax(0,1fr)}
+.portrait-wrap{width:240px;max-width:100%}
+.about-grid{grid-template-columns:minmax(0,1fr) 250px}
+.profile-figure{width:250px;max-width:100%;justify-self:end}
+
+@media(max-width:760px){
+  .home-hero,.page-masthead{width:calc(100% - 1.5rem);margin-top:.75rem}
+  .home-hero,.hero-inner{min-height:510px}
+  .hero-landscape{width:100%;background-size:auto 160%;background-position:left bottom}
+  .hero-landscape::after{background:linear-gradient(180deg,#29192320 0%,#341b2bcc 42%,#2e1a29f5 100%)}
+  .hero-inner{width:calc(100% - 2.5rem);display:flex;align-items:flex-end}
+  .hero-copy{padding:11rem 0 2.5rem}
+  .hero-copy h1{font-size:clamp(3.1rem,11vw,4.5rem)}
+  .hero-copy .eyebrow{font-size:.68rem}
+  .hero-tagline{font-size:1.34rem}
+  .hero-data{display:none}
+  .masthead-inner{width:calc(100% - 2.5rem);padding-block:3rem}
+  .intro-grid,.about-grid{grid-template-columns:1fr}
+  .portrait-wrap{width:210px}
+  .profile-figure{width:210px;justify-self:start}
+}
+
+/* Compact proportions across all seven pages. */
+.home-hero,.page-masthead{width:min(1000px,calc(100% - 3.5rem))}
+.home-hero,.hero-inner{min-height:390px}
+.hero-copy{padding-block:1.7rem}
+.hero-copy h1{font-size:clamp(3.2rem,4.7vw,4.8rem)}
+.hero-tagline{font-size:clamp(1.2rem,1.8vw,1.55rem)}
+.hero-data{height:150px}
+.masthead-inner{padding-block:2.8rem}
+.masthead-inner h1{font-size:clamp(2.5rem,3.7vw,3.5rem)}
+.intro-grid,.about-grid{max-width:850px}
+.intro-grid{grid-template-columns:190px minmax(0,1fr)}
+.portrait-wrap{width:190px}
+.about-grid{grid-template-columns:minmax(0,1fr) 200px}
+.profile-figure{width:200px}
+@media(max-width:760px){
+  .home-hero,.page-masthead{width:calc(100% - 1.25rem)}
+  .home-hero,.hero-inner{min-height:490px}
+  .hero-copy{padding:10rem 0 2rem}
+  .hero-copy h1{font-size:clamp(3rem,10vw,4.2rem)}
+  .hero-tagline{font-size:1.25rem}
+  .intro-grid,.about-grid{grid-template-columns:1fr}
+  .portrait-wrap,.profile-figure{width:170px}
+}
+
+.qualification-groups,.membership-list{border-top:1px solid #ccc7ce}
+.qualification-group{padding:1.4rem 0 1.6rem;border-bottom:1px solid #ccc7ce}
+.qualification-group h3,.membership h3{font-family:Georgia,Times New Roman,serif;font-size:1.42rem;font-weight:400;color:var(--burgundy);margin-bottom:.9rem}
+.award-list{list-style:none;padding:0;margin:0}
+.award-list li{padding:.48rem 0;border-top:1px solid #e5e1e5}
+.qualification-group .small-note{margin:.9rem 0 0;line-height:1.5}
+.membership{padding:1.25rem 0;border-bottom:1px solid #ccc7ce}
+.membership h3{line-height:1.4;margin-bottom:.3rem}
+.membership p{color:var(--muted);font-weight:700;margin:0}
+.intro-solo{max-width:850px}
+.intro-solo .intro-copy{max-width:720px;margin-inline:auto}
+
+.page-masthead::after{content:"";position:absolute;z-index:0;right:0;top:0;bottom:0;width:43%;background-image:linear-gradient(90deg,#3b1e2eea,#3b1e2e22 78%),url("https://www.pbest.co.uk/assets/peak-district-banner-original.png");background-size:cover,auto 250%;background-position:center,left bottom;background-repeat:no-repeat}
+.masthead-inner{z-index:1}
+@media(max-width:760px){.page-masthead::after{width:62%;opacity:.62;background-size:cover,auto 260%}}
+
+/* Show the broad Peak District view rather than magnifying the foreground rocks. */
+.hero-landscape{background-size:auto 100%;background-position:left center}
+.page-masthead::after{background-size:cover,auto 185%}
+@media(max-width:760px){
+  .hero-landscape{background-size:auto 100%;background-position:left center}
+  .page-masthead::after{background-size:cover,auto 185%}
+}
+
+/* Desktop proportions and reliable portrait sizing. */
+:root{--shell:1200px}
+body{font-size:1.0625rem}
+.site-nav a{font-size:.94rem}
+.home-hero,.page-masthead{width:min(1240px,calc(100% - 4rem))}
+.home-hero,.hero-inner{min-height:390px}
+.hero-landscape{width:38%;background-size:auto 105%;background-position:left center}
+.hero-inner{grid-template-columns:38% 62%}
+.hero-copy{padding:2rem 0 2rem 2rem}
+.hero-copy h1{font-size:clamp(3.5rem,5vw,5.4rem)}
+.hero-tagline{font-size:clamp(1.3rem,1.8vw,1.7rem)}
+.page-masthead::after{width:38%;background-size:cover,auto 150%}
+.page-masthead .masthead-inner{width:calc(100% - 6rem);max-width:690px;margin-left:3rem;margin-right:auto;padding-block:3.2rem}
+.page-masthead h1{font-size:clamp(2.7rem,4vw,4.1rem)}
+.intro-solo,.about-grid{max-width:1100px}
+.intro-solo .intro-copy{max-width:760px;margin-inline:0}
+.about-grid{grid-template-columns:minmax(0,1fr) 260px;gap:clamp(3rem,6vw,6rem)}
+.profile-figure{width:260px;max-width:100%;justify-self:end;align-self:start}
+.profile-figure img{width:100%;height:auto;aspect-ratio:1;object-fit:cover}
+.section-pad{padding-block:clamp(3rem,5vw,5rem)}
+@media(max-width:760px){
+  .home-hero,.page-masthead{width:calc(100% - 1.25rem)}
+  .home-hero,.hero-inner{min-height:490px}
+  .hero-landscape{width:100%;background-size:auto 100%;background-position:left center}
+  .hero-inner{display:flex;align-items:flex-end}
+  .hero-copy{padding:10rem 0 2rem}
+  .page-masthead::after{width:55%;background-size:cover,auto 175%}
+  .page-masthead .masthead-inner{width:calc(100% - 2.5rem);max-width:none;margin-inline:auto;padding-block:2.8rem}
+  .page-masthead h1{font-size:clamp(2.5rem,8vw,3.4rem)}
+  .about-grid{grid-template-columns:1fr;gap:2rem}
+  .profile-figure{width:220px;justify-self:start}
+}
+
+/* Home uses the same panoramic scale as the inner-page headers. */
+.home-hero,.hero-inner{min-height:280px}
+.hero-landscape{background-size:auto 145%;background-position:left center}
+.hero-copy{padding:1.25rem 0 1.25rem 1.5rem}
+.hero-copy .eyebrow{font-size:.7rem;margin-bottom:.4rem}
+.hero-copy h1{font-size:clamp(3rem,4vw,4rem);margin-bottom:.1rem}
+.hero-letters{font-size:1rem;line-height:1.3;margin-bottom:.3rem}
+.hero-rule{width:150px;margin:.5rem 0}
+.hero-tagline{font-size:clamp(1.1rem,1.5vw,1.4rem);line-height:1.25;max-width:640px;margin-bottom:0}
+@media(max-width:760px){
+  .home-hero,.hero-inner{min-height:360px}
+  .hero-landscape{background-size:auto 100%;background-position:left center}
+  .hero-copy{padding:8rem 0 1.4rem}
+  .hero-copy h1{font-size:clamp(2.8rem,10vw,3.8rem)}
+  .hero-tagline{font-size:1.2rem}
+}
+.personal-grid{display:grid;grid-template-columns:minmax(230px,.75fr) 1.25fr;gap:clamp(2rem,6vw,6rem);max-width:1100px}
+.personal-grid .prose{max-width:680px}
+@media(max-width:760px){.personal-grid{grid-template-columns:1fr;gap:1rem}}
+.challenge-note{background:#fff;border-left:4px solid var(--wine);padding:1.4rem 1.6rem;margin-top:2rem}
+.challenge-note .eyebrow{margin-bottom:.5rem}
+.challenge-note p:not(.eyebrow){margin-bottom:.75rem}
+.challenge-note a{font-weight:700}
+.intro-balance{max-width:1100px}
+.intro-balance .intro-copy{max-width:900px;margin-inline:auto}
+.intro-balance .intro-copy h2{max-width:900px}
+.intro-balance .intro-copy .large-copy{max-width:850px}
+.education-grid .education-aside{margin-top:0}
+@media(max-width:760px){
+  .site-nav{flex-wrap:wrap;overflow:visible;width:100%;margin-left:0;justify-content:center;padding-bottom:0}
+  .site-nav a{white-space:nowrap;padding:.4rem .5rem}
+}
+
+/* Review update: quiet footer signature and grouped credentials. */
+.footer-motto{display:block;color:var(--silver);font-family:Georgia,Times New Roman,serif;font-size:.82rem;font-style:italic;margin-bottom:.25rem}
+.level-group{margin-top:1.2rem}
+.level-group h4{font-size:.88rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 .45rem}
+.qualification-group .level-group:first-of-type{margin-top:.5rem}
+.footer-note{text-align:center}
+.insights-list{display:grid;gap:1.3rem;max-width:880px}
+.insight-essay{border-top:3px solid var(--burgundy);padding:1.8rem 0 1rem}
+.insight-essay h2{font-size:clamp(1.65rem,2.5vw,2.3rem)}
+.insight-essay p{max-width:780px}
+.insight-essay a{font-weight:700}
+
+</style>
   <style>
 .levels-guide h2{margin-bottom:1rem}
 .levels-guide p{max-width:850px}
@@ -50,6 +355,7 @@
 <section class="border-section"><div class="shell section-pad qualifications-layout"><div class="section-intro"><h2>Professional qualifications</h2><p>These awards are grouped by institution and then by qualification level, with the highest level first.</p></div><div class="qualification-groups">
 <div class="qualification-group"><h3>Chartered Insurance Institute (CII)</h3><div class="level-group"><h4>Level 4</h4><ul class="award-list"><li>Diploma in Regulated Financial Planning</li><li>Diploma in Financial Planning</li><li>Award in Pensions Update</li></ul></div><div class="level-group"><h4>Level 3</h4><ul class="award-list"><li>Certificate in Investment Operations</li><li>Certificate in Regulated Financial Services Operations</li><li>Certificate in Mortgage Advice</li><li>Award in Financial Administration (Pensions)</li><li>Certificate in Life &amp; Pensions</li><li>Award in Long Term Care Insurance</li></ul></div></div>
 <div class="qualification-group"><h3>The London Institute of Banking &amp; Finance (LIBF)</h3><div class="level-group"><h4>Level 6</h4><ul class="award-list"><li>Diploma in Financial Advice</li><li>Award in Pension Transfers</li></ul></div><div class="level-group"><h4>Level 4</h4><ul class="award-list"><li>Certificate in Long Term Care and Later Life Planning</li></ul></div><div class="level-group"><h4>Level 3</h4><ul class="award-list"><li>Certified Practitioner in Specialist Property Finance</li></ul></div></div>
+<div class="qualification-group"><h3>Pensions Management Institute</h3><div class="level-group"><h4>Level 2</h4><ul class="award-list"><li>Level 2 Award in Pension Essentials</li></ul></div></div>
 </div></div></section>
 <section class="border-section"><div class="shell section-pad qualifications-layout"><div class="section-intro"><h2>Professional memberships</h2><p>Professional membership has been part of my career development. These are my current memberships and levels.</p></div><div class="membership-list"><div class="membership"><h3>Chartered Institute for Securities &amp; Investment (CISI)</h3><p>Chartered Member; Accredited Paraplanner (APP)</p></div><div class="membership"><h3>Chartered Insurance Institute (CII)<br>Personal Finance Society (PFS)</h3><p>PFS Diploma Member</p></div><div class="membership"><h3>The London Institute of Banking &amp; Finance (LIBF)</h3><p>Member</p></div></div></div></section>
 <section class='border-section levels-guide'>
